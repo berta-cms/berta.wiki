@@ -1,6 +1,6 @@
-##How to add Facebook _like_ buttons, comments, twitter feed etc to your berta/me website
+##How to add Facebook _like_ buttons, comments, twitter feed, disqus comments or other code to berta.me website
 
-There are two ways how add (embed) elements from facebook, twitter ore almost any script
+There are two ways how add (embed) elements from facebook:
 
 1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. It is supported by google maps, YouYube, Vimeo and many others. Unfortunately not all services provide this option.
 
