@@ -1,6 +1,6 @@
 # How to add Facebook _like_ buttons, comments, twitter feed etc
 
-## There are two ways how add (embed) elements from facebook, twitter ad such.
+## There are two ways how add (embed) elements from facebook, twitter and such.
 
 1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. Unfortunately not all services provide this option. Example: 
 
