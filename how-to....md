@@ -1,16 +1,14 @@
-*How to add Facebook _like_ buttons, comments, twitter feed etc*
+##How to add Facebook _like_ buttons, comments, twitter feed etc
 
-There are two ways how add (embed) elements from facebook, twitter ad such.
+There are two ways how add (embed) elements from facebook, twitter ore almost any script
 
-1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. Unfortunately not all services provide this option. Example: 
+1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. It is supported by google maps, YouYube, Vimeo and many others. Unfortunately not all services provide this option.
 
-    peace of simple code
-
-2) if your embedding code has `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, it can damage or erase the content of your website. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field enter the JavaScript part of the code, but in description paste HTML code.  Follow our examples, if you not sure what are you doing.
+2) if your embedding code has `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, it can damage or erase the content of your website. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field pste the JavaScript part of the code, but in description field paste HTML code. Follow our examples, if you not sure what are you doing.
 
 ##Add Facebook Like button
 
-Use code above and edit values there or use this http://developers.facebook.com/docs/reference/plugins/like[Like button builder]. If something goes wrong simply delete it and start again.
+Use facebook button builder [_Like_ button builder](http://developers.facebook.com/docs/reference/plugins/like) or edit the code below. If something goes wrong simply delete it and start again.
 _Javascript include_ field should contain code like this:
 
     <div id="fb-root"></div>
@@ -22,7 +20,7 @@ _Javascript include_ field should contain code like this:
       fjs.parentNode.insertBefore(js, fjs);
     }(document, 'script', 'facebook-jssdk'));</script>
 
-The code you paste in description field of your entry should be like this:
+The code you paste into description field of your entry should be like this (replace _www.berta.me_ with your own domain name):
     
     <div class="fb-like" data-href="www.berta.me" data-send="true" data-width="450" data-show-faces="true"></div>
 
@@ -30,10 +28,11 @@ The code you paste in description field of your entry should be like this:
 ### Add Facebook comments
 
 ### Add twitter feed
+Use [twitter widget builder](https://twitter.com/about/resources/widgets/widget_profile) or modify the code below
 _elementID_ - replace with HTML element ID
 
 _your_twitter_account_ - place with your twitter account
-----
+
     <script src="http://widgets.twimg.com/j/2/widget.js"></script>
     <script>
     new TWTR.Widget({
@@ -63,7 +62,6 @@ _your_twitter_account_ - place with your twitter account
     }).render().setUser('twitter').start();
     </script>`
 
-----
 ### Add disqus comment field
 
 ### Add Tumblr page
