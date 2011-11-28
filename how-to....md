@@ -1,4 +1,4 @@
-##How to add Facebook _like_ buttons, comments, twitter feed etc
+##How to add Facebook _like_ buttons, comments, twitter feed etc to your berta/me website
 
 There are two ways how add (embed) elements from facebook, twitter ore almost any script
 
@@ -6,7 +6,7 @@ There are two ways how add (embed) elements from facebook, twitter ore almost an
 
 2) if your embedding code has `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, it can damage or erase the content of your website. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field pste the JavaScript part of the code, but in description field paste HTML code. Follow our examples, if you not sure what are you doing.
 
-##Add Facebook Like button
+###Add Facebook Like button
 
 Use facebook button builder [_Like_ button builder](http://developers.facebook.com/docs/reference/plugins/like) or edit the code below. If something goes wrong simply delete it and start again.
 _Javascript include_ field should contain code like this:
