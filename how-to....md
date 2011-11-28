@@ -29,11 +29,38 @@ Use code above and edit values there or use this [Like button builder](http://de
 ### Add Facebook comments
 
 ### Add twitter feed
-
-
 _elementID_ - place with HTML element ID
 
 _your_twitter_account_ - place with your twitter account
+
+`<script src="http://widgets.twimg.com/j/2/widget.js"></script>
+<script>
+new TWTR.Widget({
+ version: 2,
+ type: 'profile',
+ rpp: 4,
+ interval: 30000,
+ width: 250,
+ height: 300,
+ theme: {
+   shell: {
+     background: '#333333',
+     color: '#ffffff'
+   },
+   tweets: {
+     background: '#000000',
+     color: '#ffffff',
+     links: '#4aed05'
+   }
+ },
+ features: {
+   scrollbar: false,
+   loop: false,
+   live: false,
+   behavior: 'all'
+ }
+}).render().setUser('twitter').start();
+</script>`
 
 
 ### Add disqus comment field
