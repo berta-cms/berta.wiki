@@ -11,40 +11,19 @@
 ### Add Facebook Like button
 _Javascript include_ field should contain code like this:
 
-`<script src="http://widgets.twimg.com/j/2/widget.js"></script>
-<script>
-new TWTR.Widget({
-  version: 2,
-  type: 'profile',
-  rpp: 4,
-  interval: 30000,
-  width: 250,
-  height: 300,
-  theme: {
-    shell: {
-      background: '#333333',
-      color: '#ffffff'
-    },
-    tweets: {
-      background: '#000000',
-      color: '#ffffff',
-      links: '#e6caca'
-    }
-  },
-  features: {
-    scrollbar: false,
-    loop: true,
-    live: false,
-    behavior: 'default'
-  }
-}).render().setUser('berta_cms').start();
-</script>`
+`<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) {return;}
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_GB/all.js#xfbml=1";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>`
 
 The code you paste in description field of your entry should be like this:
-`<p>Entry text, and like button inside.</p>
-403976"></iframe></span></div>`
+`<div class="fb-like" data-href="www.berta.me" data-send="true" data-width="450" data-show-faces="true"></div>`
 
-Use code above and edit color values and user name or use this Like button builder from Facebook (link?). If something goes wrong simply delete it and start again.
+Use code above and edit values there or use this [Like button builder](http://developers.facebook.com/docs/reference/plugins/like/). If something goes wrong simply delete it and start again.
 
 ### Add Facebook comments
 
