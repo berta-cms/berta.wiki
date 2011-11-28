@@ -20,6 +20,7 @@ _Javascript include_ field should contain code like this:
   fjs.parentNode.insertBefore(js, fjs);
 }(document, 'script', 'facebook-jssdk'));</script>`
 
+
 The code you paste in description field of your entry should be like this:
 `<div class="fb-like" data-href="www.berta.me" data-send="true" data-width="450" data-show-faces="true"></div>`
 
@@ -28,6 +29,11 @@ Use code above and edit values there or use this [Like button builder](http://de
 ### Add Facebook comments
 
 ### Add twitter feed
+
+_elementID_ - place with HTML element ID
+
+_your_twitter_account_ - place with your twitter account
+
 
 ### Add disqus comment field
 
