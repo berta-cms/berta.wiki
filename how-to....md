@@ -65,3 +65,9 @@ _your_twitter_account_ - place with your twitter account
 ### Add disqus comment field
 
 ### Add Tumblr page
+
+### Add Soundcloud
+
+### Add Google maps
+
+### Add Speaker Deck
