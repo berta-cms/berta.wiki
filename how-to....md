@@ -36,6 +36,7 @@ _your_twitter_account_ - place with your twitter account
     <script src="http://widgets.twimg.com/j/2/widget.js"></script>
     <script>
     new TWTR.Widget({
+     id: 'elementID',
      version: 2,
      type: 'profile',
      rpp: 4,
@@ -59,7 +60,7 @@ _your_twitter_account_ - place with your twitter account
        live: false,
        behavior: 'all'
      }
-    }).render().setUser('twitter').start();
+    }).render().setUser('your_twitter_account').start();
     </script>`
 
 ### Add disqus comment field
