@@ -83,10 +83,29 @@ _your_twitter_account_ - replace with your twitter account
 
 ### Add disqus comment field
 
+To include DISQUS comments, add code privided below. Replace disqus shotname _my_name_ with yours, more info at [DISQUS Docs](http://docs.disqus.com/developers/universal/). 
+
+    <script type="text/javascript">
+        var disqus_shortname = 'my_name';
+        (function() {
+            var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+            dsq.src = 'http://' + disqus_shortname + '.disqus.com/embed.js';
+            (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+        })();
+    </script>
+
+The code you paste into description field of your entry should be like this:
+    
+    <div id="disqus_thread"></div>
+
 ### Add Tumblr page
 
 ### Add Soundcloud
 
+Soundcloud offers iframe version of embed code. No javascript code needed here.
+
 ### Add Google maps
+
+Google maps offers iframe version of embed code. No javascript code needed here.
 
 ### Add Speaker Deck
