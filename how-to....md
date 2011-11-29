@@ -27,11 +27,29 @@ The code you paste into description field of your entry should be like this (rep
 
 ### Add Facebook comments
 
-### Add twitter feed
-Use [twitter widget builder](https://twitter.com/about/resources/widgets/widget_profile) or modify the code below
-_elementID_ - replace with HTML element ID
+Use facebook [_comments_ code builder](http://developers.facebook.com/docs/reference/plugins/comments/) or edit the code below. If something goes wrong simply delete it and start again.
+_appId_ - replace application Id with your facebook application ID. Read more about facebook application ID in code builder page. Keep in mind, that this javascript code also works with _like_ button, you don't have to duplicate it.
+_Javascript include_ field should contain code like this:
 
-_your_twitter_account_ - place with your twitter account
+    <div id="fb-root"></div>
+    <script>(function(d, s, id) {
+      var js, fjs = d.getElementsByTagName(s)[0];
+      if (d.getElementById(id)) {return;}
+      js = d.createElement(s); js.id = id;
+      js.src = "//connect.facebook.net/en_GB/all.js#xfbml=1&appId=1111111111";
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));</script>
+
+The code you paste into description field of your entry should be like this (replace _www.berta.me_ with your own URL):
+    
+    <div class="fb-comments" data-href="www.berta.me" data-num-posts="2" data-width="500"></div>
+
+### Add twitter feed
+Use [twitter widget builder](https://twitter.com/about/resources/widgets/widget_profile) to get latest code snippet or use our sample provided below. 
+
+_elementID_ - replace with HTML element ID, twitter widget builder does not include _id_ definition, you must add it yourself.
+
+_your_twitter_account_ - replace with your twitter account
 
     <script src="http://widgets.twimg.com/j/2/widget.js"></script>
     <script>
