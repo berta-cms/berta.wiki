@@ -1,10 +1,13 @@
-##How to add Facebook _like_ buttons, comments, twitter feed, disqus comments or other code to berta.me website
+##How to add (embed) custom code to berta.me website
+----
 
 There are two ways how add (embed) elements from facebook:
 
 1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. It is supported by google maps, YouYube, Vimeo and many others. Unfortunately not all services provide this option.
 
 2) if your embed code has `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, it can damage or erase the content of your website. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field paste the JavaScript part of the code, but in description field paste HTML code. Follow our examples, if you not sure what are you doing.
+
+----
 
 ###Add Facebook Like button
 
@@ -112,9 +115,7 @@ Soundcloud offers iframe version of embed code. Simply grab the embed code and p
 
 ### Add Custom JavaSript code
 
-You can add any JavaScript code in berta if the code is separated from rendering (JavaScript is not executed in description field). For instance if you paste this JS code into description field it will not work:
-
-    <script src="http://speakerdeck.com/embed/4d0bcd025753086fc2000002.js"></script>
+You can add any JavaScript code in berta as long the code is separated from rendering (JavaScript is not executed in description field). For instance if you paste this JS code into description field it will be executed at all.
 
 ### Add Speaker Deck
 
