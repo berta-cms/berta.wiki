@@ -115,7 +115,7 @@ Google Maps offers iframe version of embed code. Simply grab the embed code and 
 
 ### Add Google +1 Button
 
-To include Google +1 Button, add code provided below.
+To include Google +1 Button use [builder](http://www.google.com/intl/en/webmasters/+1/button/index.html) or add code provided below:
 
     <script type="text/javascript">
       (function() {
@@ -129,7 +129,7 @@ The code you paste into description field of your entry should be like this:
     
     <div class="g-plusone" data-size="tall"></div>
 
-More info and customization options on [Google +1 Button](https://developers.google.com/+/plugins/+1button/). 
+More info and customization options on [Google +1 Button](https://developers.google.com/+/plugins/+1button/).
 
 ### Add Custom JavaSript code
 
