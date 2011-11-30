@@ -115,7 +115,7 @@ Soundcloud offers iframe version of embed code. Simply grab the embed code and p
 
 ### Add Custom JavaSript code
 
-You can add any JavaScript code in berta as long the code is separated from rendering (JavaScript is not executed in description field).
+You can add any JavaScript code in berta as long the code is separated from rendering – pasting JavaScript into settings panel – YES, **pasting it into description field – NO!**
 
 ### Add Speaker Deck
 
