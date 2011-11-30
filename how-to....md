@@ -1,11 +1,11 @@
 ##How to add (embed) custom code to berta.me website
 ----
 
-There are two ways how add (embed) elements from facebook:
+There are two ways how add (embed) elements from other webites:
 
-1) if embed code contains `<iframe>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. It is supported by google maps, YouYube, Vimeo and many others. Unfortunately not all services provide this option.
+1) if embed code contains `<iframe>` or `<div>` then just open description field, choose HTML in upper right corner and paste the code. This is the simplest method. It is supported by google maps, YouYube, Vimeo and many others. Unfortunately not all services provide this option.
 
-2) if your embed code has `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, it can damage or erase the content of your website. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field paste the JavaScript part of the code, but in description field paste HTML code. Follow our examples, if you not sure what are you doing.
+2) if your embed code also contains `<script>` in it, that means some JavaScript will be executed. This is more tricky, because if the code is somehow wrong, **it can damage or erase the content of your website**. To add JavaScript code go to _Settings > Other settings > Javascript include_ field. In this field paste the JavaScript part of the code, but in description field paste HTML code. Follow our examples, if you not sure what are you doing.
 
 ----
 
@@ -124,3 +124,5 @@ Not supported at the moment
 ### Add Tumblr page
 
 Not supported at the moment
+
+If you wish for more, please post a [new issue](https://github.com/berta-cms/berta/issues/new) or contact us.
