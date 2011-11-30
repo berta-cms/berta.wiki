@@ -111,7 +111,25 @@ Soundcloud offers iframe version of embed code. Simply grab the embed code and p
 
 ### Add Google maps
 
-Soundcloud offers iframe version of embed code. Simply grab the embed code and paste into HTML of description field.
+Google Maps offers iframe version of embed code. Simply grab the embed code and paste into HTML of description field.
+
+### Add Google +1 Button
+
+To include Google +1 Button, add code provided below.
+
+    <script type="text/javascript">
+      (function() {
+        var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
+        po.src = 'https://apis.google.com/js/plusone.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
+      })();
+    </script>
+
+The code you paste into description field of your entry should be like this:
+    
+    <div class="g-plusone" data-size="tall"></div>
+
+More info and customization options on [Google +1 Button](https://developers.google.com/+/plugins/+1button/). 
 
 ### Add Custom JavaSript code
 
