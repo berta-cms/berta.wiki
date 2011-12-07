@@ -30,15 +30,31 @@ Small picture to display in the address bar of the browser. The file must be in 
 ### Grid step
 Distance in pixels for snap-to-grid dragging. To switch dragging off change it to 1.
 
-#Media
+##Media
 Berta allows you to use two sizes of the gallery images – small and large. How much it will be you can define here. Original images are not affected. If image is smaller then max size, then it will be not changed.
 
-## #Entry Layout
-### Lightbox settings
+### Entry Layout
+## Lightbox settings
 Enlarged images are shown in lightbox and you can adjust settings here.
-Auto-rewind gallery slidehow
-Video player
 
-## #Banners
-## #Language
-## #Other settings
+### Auto-rewind gallery slideshow
+Display the first image after clicking on the last image in galleries that are in slideshow mode.
+### Video player
+Choose between the two visually different players for your video files.
+
+## Banners
+Banners are images which are visible in all sections. Use it for buttons or social icons in your site.
+
+### Language
+Interface language
+Choose language of berta interface. Refresh site, to apply.
+
+## Other settings
+Google Analytics ID
+The ID of the Google Analytics site profile. To obtain an ID, register in [Google Analytics](http://google.com/analytics) and create a profile for your site.
+
+### Advanced file uploading enabled
+Set if the advanced uploading features (selecting multiple files at once, asynchronous uploading) are enabled. You should not disable them UNLESS you are experiencing problems with file uploads.
+
+### Javascript include
+Javascript code included right before closing element. It allows you to execute code needed for specific plugins or facebook buttons, comments and twitter feed. [Read more here]
