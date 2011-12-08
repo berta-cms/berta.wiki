@@ -57,4 +57,4 @@ The ID of the Google Analytics site profile. To obtain an ID, register in [Googl
 Set if the advanced uploading features (selecting multiple files at once, asynchronous uploading) are enabled. You should not disable them UNLESS you are experiencing problems with file uploads.
 
 ### JavasScript include
-Javascript code included right before closing element. It allows you to execute code needed for specific plugins or facebook buttons, comments and twitter feed. [Read more here](https://github.com/berta-cms/berta/wiki/how-to...)
+Javascript code included right before closing element. It allows you to execute code needed for specific plugins or facebook buttons, comments and twitter feed. [Read more here](https://github.com/berta-cms/berta/wiki/Include-JavaScript-code)
