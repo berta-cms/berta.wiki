@@ -2,6 +2,6 @@ Welcome to the berta.me wiki!
 
 In this wiki you'll find info about how to tweak and customize berta.me website. We just started to fill it with content so your help is appreciated!
 
-###[Learn how to embed facebook buttons, comments, twitter feed and other kind of code](https://github.com/berta-cms/berta/wiki/how-to...)
+###[Learn how to embed facebook buttons, comments, twitter feed and other kind of code](https://github.com/berta-cms/berta/wiki/Include-JavaScript-code)
 
 More comming soon
