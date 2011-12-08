@@ -1,0 +1,7 @@
+How to change address of your section from **www.berta.me/?section-happy-websites** to **www.berta.me/happy-websites**?
+It is very simple! If you host on our servers it will be automatically, but if not, then make sure your +htaccess+ file is active (it is in root folder of berta). For downloadable berta by default it is off, because not all servers support it.
+If it is supported on yours, then simply rename it by adding '.' before the name. File name has to look like this:
+
++.htaccess+
+
+If your server does not support it you might see error messages. Then simply remove the dot from the name and it will be inactive again.
