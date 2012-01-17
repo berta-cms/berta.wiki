@@ -54,6 +54,8 @@ _elementID_ - replace with HTML element ID, twitter widget builder does not incl
 
 _your_twitter_account_ - replace with your twitter account
 
+The code below goes to JS field in Settings panel (it is default code, just line with _id: 'elementID'_ is added):
+
     <script src="http://widgets.twimg.com/j/2/widget.js"></script>
     <script>
     new TWTR.Widget({
@@ -83,6 +85,10 @@ _your_twitter_account_ - replace with your twitter account
      }
     }).render().setUser('your_twitter_account').start();
     </script>`
+
+Add following code into HTML view of description field (or any where you can paste HTML). Don't forget to change _elementID_ here too – it must be the same as in code above.
+
+    <div id="elementID"></div>
 
 ### Add disqus comment field
 
