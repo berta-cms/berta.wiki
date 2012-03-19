@@ -8,13 +8,24 @@ If you would like to edit a specific section of the site, simply find the approp
 To ensure that your new styles are applied, make sure that they carry enough "weight" and that there isn't a style lower in the CSS file that is being applied after yours.
 
 This is an example of CSS definition for text style Heading 2:
-----#pageEntries .xEntry h2 {
-----color: rgb(0, 0, 0);
-----font-family: Georgia,"Times New Roman",Times,serif;
-----font-size: 18px;
-----font-weight: normal;
-----font-style: normal;
-----font-variant: normal;
-----line-height: 24px;
-----margin: 0pt;
-----}
+----
+#pageEntries .xEntry h2 {
+
+color: rgb(0, 0, 0);
+
+font-family: Georgia,"Times New Roman",Times,serif;
+
+font-size: 18px;
+
+font-weight: normal;
+
+font-style: normal;
+
+font-variant: normal;
+
+line-height: 24px;
+
+margin: 0pt;
+
+}
+----
