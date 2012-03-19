@@ -1,0 +1,2 @@
+To add custom CSS or change current values go to _Template settings_ and _Custom CSS_ tab.
+To restore default values erase everything from the Custom CSS field.
