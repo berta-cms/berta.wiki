@@ -141,6 +141,10 @@ More info and customization options on [Google +1 Button](https://developers.goo
 
 You can add any JavaScript code in berta as long the code is separated from rendering – pasting JavaScript into settings panel – YES, **pasting it into description field – NO!**
 
+### Add Multiple social media icons at once!
+
+Please, check [here](https://berta.tenderapp.com/kb/faq/how-to-add-social-media-buttons) how to do that.
+
 ### Add Speaker Deck
 
 Not supported at the moment
