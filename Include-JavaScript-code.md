@@ -143,7 +143,7 @@ You can add any JavaScript code in berta as long the code is separated from rend
 
 ### Add Multiple social media icons at once!
 
-Please, check [here](https://berta.tenderapp.com/kb/faq/how-to-add-social-media-buttons) how to do that.
+Please, look [here](https://berta.tenderapp.com/kb/faq/how-to-add-social-media-buttons) for instructions.
 
 ### Add Speaker Deck
 
