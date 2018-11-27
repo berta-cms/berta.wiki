@@ -1,0 +1,1 @@
+The procedure is the same as [installing](https://github.com/berta-cms/berta/wiki/Installation) a new Berta except the `storage` folder. It is a place where all your content lives. Keep this folder and delete all other Berta files and folders. Copy Berta files from new version instead.
