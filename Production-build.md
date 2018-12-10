@@ -1,3 +1,3 @@
 - Install PHP dependencies except requirements for development `cd _api_app` and `composer install --no-dev`
 - Build Angular app for production `cd editor` then `npm install` then `ng build --prod`. This creates `engine/dist` folder with production ready files.
-- Delete `engine/editor` folder with Angular application source code it's not needed for production.
+- Delete `editor` folder with Angular application source code it's not needed for production.
