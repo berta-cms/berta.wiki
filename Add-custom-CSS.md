@@ -19,5 +19,3 @@ This is an example of CSS definition for text style Heading 2:
        line-height: 24px;
        margin: 0pt;
     }
-
-[CSS Help](http://www.css-help.com/css-glossary.htm) might be a helpful recource
