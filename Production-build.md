@@ -19,12 +19,22 @@ fi
 echo "✓ Node.js v20 detected"
 echo "Proceeding with the build..."
 
+echo "Install PHP dependencies"
 cd _api_app
 composer install --no-dev
-cd ../editor
+cd ..
+
+echo "Install legacy assets"
+npm install
+npm run build
+rm -rf node_modules
+
+echo "Install Angular editor dependencies"
+cd editor
 npm install
 npm run build
 cd ..
 rm -rf editor
+
 echo "Done."
 ```
