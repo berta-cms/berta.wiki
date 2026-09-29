@@ -9,14 +9,14 @@
 #!/bin/bash
 # Compile a Berta for production
 
-if [[ $(node -v) != v20* ]]; then
-    echo "❌ Error: This script requires Node.js v20.x"
+if [[ $(node -v) != v24* ]]; then
+    echo "❌ Error: This script requires Node.js v24.x"
     echo "Current version: $(node -v)"
-    echo "Please use Node.js v20 and try again. (nvm use 20)"
+    echo "Please use Node.js v24 and try again. (nvm use 24)"
     exit 1
 fi
 
-echo "✓ Node.js v20 detected"
+echo "✓ Node.js v24 detected"
 echo "Proceeding with the build..."
 
 echo "Install PHP dependencies"
