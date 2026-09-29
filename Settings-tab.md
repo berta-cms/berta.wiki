@@ -12,9 +12,6 @@ Text that appears in the bowser title bar
 ### description 
 Site description is visible only to search engines. It should not be longer than one or two sentences.
 
-### keywords
-Keywords visible only to search engines. Keywords along with the description can improve your site ranking in search results, but not significantly.
-
 ## Navigation
 These settings change behavior of menu items
 
